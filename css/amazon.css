@@ -10,44 +10,58 @@ body{
 html{
     font-size: 62.5%;
 }
+
 /*NAVBAR*/
 .navbar{
     background-color: #131921;
     color: white;
     display: flex;
     justify-content: space-between;
-   flex-wrap: wrap;
-    columns: repeat(2, 1fr);
+    flex-flow: row wrap;
+    /* columns: repeat(2, 1fr); */
     padding: 1rem 2rem;
+    background-color: #04734b;
+    width: 100%;
+}
+.navbar .logo img{
+    width: 8rem;
+    height: 100%;
+    object-fit: cover;
+    padding: 0;
+    
 }
 .nav-links{
     display: flex;
     gap: 1rem;
-    background-color: white;
+    flex-wrap: nowrap;
+    padding: 0;
 }
 .nav-links a{
-    color: #0f1111;
+    display:flex;
+    align-self:center;
+    color: #fff;
     text-decoration: none;
     font-size: 1.5rem;
 }
 
 .secondary-nav{
     display:flex;
-    align-items:center;
     flex-wrap:wrap;
-    align-items:flex-end;
-    gap:2rem;
-    padding:1rem 2rem;
-    background:#232f3e;
+    position:absolute;
+    top:6rem;
+    left:0;
+    background:#085749;
     width:100%;
     justify-content:space-between;
     margin-top:.5rem;
+    flex-flow: row wrap;
+    padding: 1rem 2rem;
 }
 .secondary-nav a{
     color:white;
     text-decoration:none;
     font-size:1.9rem;
-    margin-top: 1px;;
+   
 }
 /* Dropdown */
 
