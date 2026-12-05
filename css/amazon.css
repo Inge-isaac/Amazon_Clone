@@ -30,6 +30,13 @@ html{
     padding: 0;
     
 }
+.logo:hover{
+    padding: 0 7 0 5;
+    border: 1px solid #fff;
+    border-radius: 2px;
+    outline:0;
+}
+
 .nav-links{
     display: flex;
     gap: 1rem;
@@ -145,7 +152,7 @@ html{
 }
 /*HERO*/
 .hero{
-    height: 300px;
+    height: 20rem;
     background:url("https://picsum.photos/1200/300")
     center/hover;
     display: flex;
@@ -167,19 +174,22 @@ html{
 .productos{
     display: grid;
     grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
-    gap: 1.5 rem;
-    padding: 2rem;
+    gap: 2rem;
+    padding: 2rem;   
 }
 .card{
     background-color: white;
-    padding: 1rem;
-    border-radius: 8px;
+    padding: .5rem;
+    border-radius: 1rem;
     text-align: center;
+    height: 70vh;
 }
 .card img{
     width: 100%;
-    height: 250px;
+    height: 85%;
     object-fit: cover;
+    border-radius: 1rem;
+
 }
 .card h3{
     margin: 1rem 0;
