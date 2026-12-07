@@ -209,7 +209,7 @@ html{
     background-color: white;
     border-radius: 1rem;
     text-align: center;
-    
+    font-size: 1.4rem;
 }
 .card-exp{
     display: grid;
@@ -220,7 +220,7 @@ html{
     border-radius: 1rem;
     text-align: center;
     height: 75vh;
-     gap: .5rem;
+    gap: .5rem;
 }
 .card-exp img{
     width: 100%;
@@ -232,13 +232,15 @@ html{
     justify-content: center;
     grid-column: span 2;
     font-size: 1.6rem;
-    margin: 0;
+    margin: 1rem 0;
 }
-/* .card-exp p{
+ .card-exp p{
     display: flex;
     justify-content: center;
+    grid-column: span 2;
+    font-size: 1.4rem;
     margin: 0;
-} */
+ }
 .card img{
     width: 100%;
     object-fit: cover;
