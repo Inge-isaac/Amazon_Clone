@@ -39,9 +39,50 @@ html{
     border:none;
     background-color: #febd69;
 }
+.nav-div{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+.nav-line1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin-right: .3rem;
+    height: 100%;
+}
+.nav-line1 img{
+    width: 3rem;
+    height: 100%;
+    object-fit: cover;
+}
+.nav-div div{
+    display:flex;
+    float: none;
+    position:static;
+    align-items:center;
+    justify-content:center;
+    padding:0;
+    margin:0;
+    height:100%;
+}
+.account{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.orders{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 
 .logo:hover,
 .location:hover,
+.nav-div:hover,
 .account:hover,
 .orders:hover,
 .cart:hover{
@@ -193,6 +234,11 @@ html{
     font-size: 1.6rem;
     margin: 0;
 }
+/* .card-exp p{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+} */
 .card img{
     width: 100%;
     object-fit: cover;
